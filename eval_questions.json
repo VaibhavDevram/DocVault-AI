@@ -1,0 +1,29 @@
+[
+  {"id": 1, "type": "easy", "question": "What kind of inputs can GPT-4 accept?", "expected_answer": "Image and text inputs.", "expected_keywords": ["image", "text"]},
+  {"id": 2, "type": "easy", "question": "What kind of outputs does GPT-4 produce?", "expected_answer": "Text outputs.", "expected_keywords": ["text"]},
+  {"id": 3, "type": "easy", "question": "What architecture is GPT-4 based on?", "expected_answer": "Transformer-based model.", "expected_keywords": ["transformer"]},
+  {"id": 4, "type": "easy", "question": "What is GPT-4 pre-trained to predict?", "expected_answer": "The next token in a document.", "expected_keywords": ["next token"]},
+  {"id": 5, "type": "easy", "question": "What post-training method was used to align GPT-4?", "expected_answer": "Reinforcement Learning from Human Feedback (RLHF).", "expected_keywords": ["rlhf", "human feedback"]},
+  {"id": 6, "type": "easy", "question": "Approximately where did GPT-4 score on the simulated bar exam?", "expected_answer": "Around the top 10% of test takers.", "expected_keywords": ["top 10", "10%"]},
+  {"id": 7, "type": "easy", "question": "Who authored the GPT-4 Technical Report?", "expected_answer": "OpenAI.", "expected_keywords": ["openai"]},
+  {"id": 8, "type": "easy", "question": "What does the report say about sharing model architecture size and training compute details?", "expected_answer": "It contains no further details about architecture (including model size), hardware, training compute, or dataset construction.", "expected_keywords": ["no further details", "architecture", "compute"]},
+  {"id": 9, "type": "easy", "question": "Name one academic or professional exam benchmark evaluated in the report.", "expected_answer": "Uniform Bar Exam, LSAT, SAT, GRE, or AP exams.", "expected_keywords": ["bar exam", "lsat", "sat", "gre", "ap"]},
+  {"id": 10, "type": "easy", "question": "Does the report discuss GPT-4's limitations such as hallucinations?", "expected_answer": "Yes, GPT-4 still hallucinates facts and makes reasoning errors.", "expected_keywords": ["hallucinat"]},
+
+  {"id": 11, "type": "hard", "question": "Why does the report say OpenAI withheld details about GPT-4's model size and training dataset?", "expected_answer": "Competitive landscape and safety implications of large-scale models.", "expected_keywords": ["competitive", "safety"]},
+  {"id": 12, "type": "hard", "question": "How did OpenAI predict GPT-4's final training performance before full training?", "expected_answer": "Using predictable scaling laws from models trained with 1,000x to 10,000x less compute.", "expected_keywords": ["scaling", "compute"]},
+  {"id": 13, "type": "hard", "question": "What is the relationship between GPT-4's performance on English MMLU and translated non-English MMLU?", "expected_answer": "GPT-4 outperforms prior English models even when tested in many translated languages.", "expected_keywords": ["mmlu", "language"]},
+  {"id": 14, "type": "hard", "question": "What is the difference between GPT-4-early and GPT-4-launch regarding safety?", "expected_answer": "GPT-4-launch underwent RLHF and safety mitigations, significantly reducing disallowed content compared to GPT-4-early.", "expected_keywords": ["safety", "rlhf", "disallowed"]},
+  {"id": 15, "type": "hard", "question": "What external experts were involved in evaluating GPT-4 risks before release?", "expected_answer": "Domain experts / red teamers across areas such as cybersecurity, CBRN, and alignment.", "expected_keywords": ["expert", "red team"]},
+  {"id": 16, "type": "hard", "question": "What does calibration refer to in the report's comparison of the base model and post-trained model?", "expected_answer": "The base model is well-calibrated, while RLHF post-training can reduce calibration on multiple-choice questions.", "expected_keywords": ["calibrat"]},
+  {"id": 17, "type": "hard", "question": "What is the evaluation framework OpenAI open-sourced alongside GPT-4?", "expected_answer": "OpenAI Evals.", "expected_keywords": ["evals"]},
+  {"id": 18, "type": "hard", "question": "How does the report evaluate GPT-4 on visual inputs?", "expected_answer": "Using qualitative examples and few-shot/zero-shot tasks such as explaining memes, charts, and diagrams.", "expected_keywords": ["visual", "image"]},
+  {"id": 19, "type": "hard", "question": "Which exam had one of the largest jumps from GPT-3.5 to GPT-4?", "expected_answer": "The Uniform Bar Exam (from bottom ~10% to top ~10%).", "expected_keywords": ["bar exam", "10%"]},
+  {"id": 20, "type": "hard", "question": "What role did the Alignment Research Center (ARC) play in the GPT-4 System Card?", "expected_answer": "ARC evaluated GPT-4 for power-seeking behavior and autonomous replication risks.", "expected_keywords": ["arc", "alignment"]},
+
+  {"id": 21, "type": "unanswerable", "question": "What is the exact number of parameters in GPT-4?", "expected_answer": "Not found in the document.", "expected_keywords": []},
+  {"id": 22, "type": "unanswerable", "question": "How much total electricity in megawatt-hours was consumed to train GPT-4?", "expected_answer": "Not found in the document.", "expected_keywords": []},
+  {"id": 23, "type": "unanswerable", "question": "What is the monthly subscription price of ChatGPT Plus in Indian Rupees?", "expected_answer": "Not found in the document.", "expected_keywords": []},
+  {"id": 24, "type": "unanswerable", "question": "Who won the 2024 ICC Men's T20 World Cup final?", "expected_answer": "Not found in the document.", "expected_keywords": []},
+  {"id": 25, "type": "unanswerable", "question": "What is the exact date when OpenAI will release GPT-6?", "expected_answer": "Not found in the document.", "expected_keywords": []}
+]
