@@ -1,4 +1,6 @@
-# On-Device AI Document QA Assistant
+# DocVault AI
+
+**Local-First, Offline PDF Question-Answering Assistant**
 
 A lightweight, **100% local AI assistant** that lets you ask questions over large PDF documents right on your own laptop—**no paid APIs, no cloud uploads, and no internet needed** after setup. Every answer comes with the exact **page numbers and passages** it used.
 
